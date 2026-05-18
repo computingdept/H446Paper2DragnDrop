@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>H446/02 Drag-and-Drop Coding Practice</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <h1>H446/02 Algorithms and Programming: Drag-and-Drop Coding Practice</h1>
+      <p>Fill the missing code tiles. Each task includes context, a source paper link and a worked explanation.</p>
+    </div>
+    <div class="score-pill" id="scorePill">0 / 0 checked</div>
+  </header>
+  <nav class="year-tabs" id="yearTabs"></nav>
+  <main class="layout">
+    <aside class="sidebar">
+      <div class="side-head">
+        <strong>Practice tasks</strong>
+        <button class="small" id="resetBtn">Reset</button>
+      </div>
+      <div id="taskList"></div>
+      <div class="tipbox">
+        <strong>How to use</strong>
+        <p>Drag a green tile into a blank, or tap a tile then tap the blank. Use <strong>Check</strong> to mark. Use <strong>Show answer</strong> for modelling.</p>
+      </div>
+    </aside>
+    <section class="task-panel">
+      <div class="card" id="taskCard"></div>
+    </section>
+    <aside class="answer-panel">
+      <div class="card sticky">
+        <h2>Worked answer</h2>
+        <div id="answerBox" class="muted">Check your answer or choose “Show answer” to see the explanation.</div>
+      </div>
+    </aside>
+  </main>
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
